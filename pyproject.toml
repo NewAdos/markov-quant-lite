@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "markov-quant-lite"
+version = "0.1.0"
+description = "Zero-dependency Python toolkit for Markov chain simulations, Monte Carlo estimation, and probability calibration."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["monte-carlo", "markov-chain", "probability", "quantitative-modeling", "statistics"]
+
+[tool.setuptools.packages.find]
+include = ["quant_sim*"]
